@@ -152,7 +152,7 @@ Instructor: Mr. Maxil S. Urocay, MSCS candidate (Data Structures and Algorithms)
 
 ## Documentation
 
-The full paper is in this repository: `K22_LABSYNC_IMRAD.pdf`.
+The full paper is in this repository: [K22_LABSYNC_IMRAD.pdf](K22_LABSYNC_IMRAD.pdf).
 
 ## License
 
